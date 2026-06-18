@@ -1,1 +1,1 @@
-print("Hello GitHub, actualizando mi repositorio remoto!")
+print("Este cambio se hizo directamente en GitHub!")
